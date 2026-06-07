@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>OpenSourceProject</key>
+	<string>CMake</string>
+	<key>OpenSourceVersion</key>
+	<string>3.25.3</string>
+	<key>OpenSourceWebsiteURL</key>
+	<string>https://cmake.org/</string>
+	<key>OpenSourceURL</key>
+	<string>https://cmake.org/files/v3.25/cmake-3.25.3.tar.gz</string>
+	<key>OpenSourceSHA1</key>
+	<string>5709a7e572df220655659155d26b2f56cb97acf3</string>
+	<key>OpenSourceImportDate</key>
+	<string>2026-06-07</string>
+	<key>OpenSourceLicense</key>
+	<string>BSD 3-Clause</string>
+	<key>OpenSourceLicenseFile</key>
+	<string>CMake.txt</string>
+	<key>OpenSourceModifications</key>
+	<array>
+		<string>Set cmake_binary_dir to OBJROOT</string>
+	</array>
+</dict>
+</plist>
