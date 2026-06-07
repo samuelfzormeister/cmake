@@ -91,7 +91,7 @@ endif
 CMAKE_TARBALL = $(SRCROOT)/$(Project)-$(ProjectVersion).tar.gz
 CMAKE_SRCROOT = $(SRCROOT)/$(Project)-$(ProjectVersion)
 
-# [Project|cmake]: Install will fail if the group doesn't match what we mkdir'd earlier.
+# [Project|cmake]: This isn't the best thing to do.
 PARALLEL = $(shell sysctl -n hw.ncpu)
 
 BOOTSTRAP = $(CMAKE_SRCROOT)/bootstrap
